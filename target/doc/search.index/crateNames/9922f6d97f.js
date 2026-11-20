@@ -1,0 +1,1 @@
+rd_("Aaembedded_f32_sqrtoembedded_vector")

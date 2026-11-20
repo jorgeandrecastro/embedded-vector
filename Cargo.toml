@@ -1,0 +1,32 @@
+[package]
+name = "embedded-vector"
+version = "0.2.1"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Jorge Andre Castro <georgeandrec@gmail.com>"]
+description = "2D, 3D, and 4D f32 vectors for no_std embedded systems"
+license = "GPL-2.0-or-later"
+readme = "README.md"
+repository = "https://github.com/jorgeandrecastro/embedded-vector"
+documentation = "https://docs.rs/embedded-vector"
+keywords = ["vector", "math", "no-std", "embedded", "f32"]
+categories = ["mathematics", "no-std", "no-std::no-alloc", "embedded"]
+exclude = [".github/", ".gitignore", "target/"]
+
+[lib]
+name = "embedded_vector"
+path = "lib.rs"
+
+[dependencies]
+embedded-f32-sqrt = "0.2"
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["VecError"],"struct":["Vec2","Vec3","Vec4"]};
