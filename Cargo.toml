@@ -1,11 +1,11 @@
 [package]
 name = "embedded-vector"
-version = "0.2.1"
+version = "0.3.0"
 edition = "2024"
-rust-version = "1.85"
+rust-version = "1.95"
 authors = ["Jorge Andre Castro <georgeandrec@gmail.com>"]
 description = "2D, 3D, and 4D f32 vectors for no_std embedded systems"
-license = "GPL-2.0-or-later"
+license = "MIT OR Apache-2.0"
 readme = "README.md"
 repository = "https://github.com/jorgeandrecastro/embedded-vector"
 documentation = "https://docs.rs/embedded-vector"

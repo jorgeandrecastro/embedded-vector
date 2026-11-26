@@ -10,7 +10,7 @@ checksum = "1fb45ffa2451b2b2b68f3b97bf16e42c2ae25bb642f08ce772fe53a4c47f4f84"
 
 [[package]]
 name = "embedded-vector"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "embedded-f32-sqrt",
 ]

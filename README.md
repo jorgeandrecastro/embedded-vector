@@ -3,8 +3,9 @@
 `f32` 2D, 3D, and 4D vectors for `no_std` embedded systems.
 
 [![Crates.io](https://img.shields.io/crates/v/embedded-vector)](https://crates.io/crates/embedded-vector)
-[![License: GPL-2.0-or-later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
 [![no_std](https://img.shields.io/badge/no__std-✓-green)]()
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%20or%20Apache--2.0-blue.svg)](https://opensource.org/licenses/MIT)
+[![docs.rs](https://docs.rs/embedded-vector/badge.svg)](https://docs.rs/embedded-vector)
 
 ---
 
@@ -21,7 +22,7 @@
 
 ```toml
 [dependencies]
-embedded-vector = "0.2.1"
+embedded-vector = "0.3.0"
 ```
 
 ## Quick start
@@ -134,8 +135,17 @@ cargo test
 Integration tests are in `tests/`: `common_api`, `operators`, `projection`,
 `robustness`, `vec2`, `vec3`, and `vec4`.
 
-## License
+## 🛡️ License
 
-GPL-2.0-or-later — see [LICENSE](LICENSE).
+Licensed under either of:
 
-Copyright © 2026 Jorge Andre Castro.
+    MIT license (http://opensource.org/licenses/MIT)
+
+    Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
+
+at your option.
+
+## 🦅 About
+
+Developed by Jorge Andre Castro.
+
